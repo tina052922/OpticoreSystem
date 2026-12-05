@@ -10,7 +10,9 @@ Smart-Campus Navigation System/dist/
 public/campus-photos/
 
 # env (never commit secrets)
-.env.*.local
+.env
+.env.*
+!.env.example
 
 # debug / os
 npm-debug.log*
